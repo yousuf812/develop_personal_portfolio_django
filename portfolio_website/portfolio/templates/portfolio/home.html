@@ -1,0 +1,39 @@
+{% extends "portfolio/base.html" %}
+
+{% block title %}
+Home
+{% endblock %}
+
+{% block content %}
+
+<div class="text-center py-5">
+
+    <h1 class="display-4">
+
+        Hi, I'm Abdullah Yousuf 👋
+
+    </h1>
+
+    <p class="lead">
+
+        Django Web Developer
+
+    </p>
+
+    <p>
+
+        I build modern, responsive and dynamic web applications using
+        Django, Python, Bootstrap and JavaScript.
+
+    </p>
+
+    <a href="{% url 'projects' %}"
+       class="btn btn-primary btn-lg">
+
+        View My Projects
+
+    </a>
+
+</div>
+
+{% endblock %}

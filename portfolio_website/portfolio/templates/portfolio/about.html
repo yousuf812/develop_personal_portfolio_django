@@ -1,0 +1,130 @@
+{% extends "portfolio/base.html" %}
+
+{% block title %}
+About
+{% endblock %}
+
+{% block content %}
+
+<h2 class="mb-4">
+
+About Me
+
+</h2>
+
+<p>
+
+I'm a passionate Django Web Developer with experience in building
+dynamic websites and web applications.
+
+</p>
+
+<hr>
+
+<h3>
+
+Skills
+
+</h3>
+
+{% for skill in skills %}
+
+<div class="mb-3">
+
+<strong>
+
+{{ skill.name }}
+
+</strong>
+
+<div class="progress">
+
+<div class="progress">
+    <div class="progress-bar" role="progressbar"
+         style="width: {{ skill.proficiency }}%;"
+         aria-valuenow="{{ skill.proficiency }}"
+         aria-valuemin="0"
+         aria-valuemax="100">
+        {{ skill.proficiency }}%
+    </div>
+</div>
+
+</div>
+
+</div>
+
+{% empty %}
+
+<p>
+
+No skills available.
+
+</p>
+
+{% endfor %}
+
+<hr>
+
+<h3>
+
+Work Experience
+
+</h3>
+
+{% for exp in experiences %}
+
+<div class="card mb-3">
+
+<div class="card-body">
+
+<h5>
+
+{{ exp.position }}
+
+</h5>
+
+<h6>
+
+{{ exp.company }}
+
+</h6>
+
+<p>
+
+{{ exp.start_date }}
+
+-
+
+{% if exp.end_date %}
+
+{{ exp.end_date }}
+
+{% else %}
+
+Present
+
+{% endif %}
+
+</p>
+
+<p>
+
+{{ exp.description }}
+
+</p>
+
+</div>
+
+</div>
+
+{% empty %}
+
+<p>
+
+No experience found.
+
+</p>
+
+{% endfor %}
+
+{% endblock %}

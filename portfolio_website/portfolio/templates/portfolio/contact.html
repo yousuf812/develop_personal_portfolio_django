@@ -1,0 +1,109 @@
+{% extends "portfolio/base.html" %}
+
+{% block title %}
+Contact
+{% endblock %}
+
+{% block content %}
+
+<h2 class="mb-4">
+
+Contact Me
+
+</h2>
+
+<div class="row">
+
+<div class="col-md-7">
+
+<form method="POST">
+
+{% csrf_token %}
+
+{{ form.as_p }}
+
+<button class="btn btn-success">
+
+Send Message
+
+</button>
+
+</form>
+
+</div>
+
+<div class="col-md-5">
+
+<div class="card shadow">
+
+<div class="card-body">
+
+<h4>
+
+Contact Information
+
+</h4>
+
+<p>
+
+<strong>Email:</strong>
+
+you@example.com
+
+</p>
+
+<p>
+
+<strong>Phone:</strong>
+
++8801XXXXXXXXX
+
+</p>
+
+<hr>
+
+<h5>
+
+Social Media
+
+</h5>
+
+<p>
+
+<a href="https://github.com/yourusername">
+
+GitHub
+
+</a>
+
+</p>
+
+<p>
+
+<a href="https://linkedin.com/in/yourusername">
+
+LinkedIn
+
+</a>
+
+</p>
+
+<p>
+
+<a href="https://facebook.com/yourusername">
+
+Facebook
+
+</a>
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}
